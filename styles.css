@@ -1,0 +1,1067 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Neue', cursive;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+.app-header {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* PWA Install Button */
+.pwa-install-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.pwa-install-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.app-header h1 {
+    font-size: 2.5rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    margin-bottom: 10px;
+}
+
+.score-display {
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+}
+
+/* Score Display Styles */
+.score-display {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.score-label {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+.score-value {
+    display: block;
+    font-size: 48px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation Styles */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: linear-gradient(45deg, #ffd93d, #ff6b6b);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.nav-btn:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.nav-btn.active {
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+}
+
+/* Content Area */
+.content-area {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    min-height: 500px;
+}
+
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.content-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #4a4a4a;
+}
+
+/* Home Section */
+.welcome-card {
+    text-align: center;
+    padding: 40px;
+}
+
+.welcome-card h2 {
+    color: #ff6b6b;
+    margin-bottom: 20px;
+}
+
+.welcome-card p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.fun-characters {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.character {
+    font-size: 4rem;
+}
+
+.learning-info {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.learning-info h3 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    color: #ffd700;
+}
+
+.learning-info p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+/* Year Dropdown Styles */
+.year-dropdown-container {
+    position: relative;
+    margin-top: 1.5rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.year-dropdown-btn {
+    width: 100%;
+    background: linear-gradient(45deg, #ffd93d, #ff6b6b);
+    border: none;
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.year-dropdown-btn:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    transform: translateY(-2px);
+}
+
+.dropdown-arrow {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.year-dropdown-btn.active .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+.year-dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+    max-height: 400px;
+    overflow-y: auto;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    margin-top: 5px;
+}
+
+.year-dropdown-content.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.year-option {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.year-option:last-child {
+    border-bottom: none;
+}
+
+.year-option:hover {
+    background-color: #f8f9fa;
+}
+
+.year-option.selected {
+    background-color: #e3f2fd;
+}
+
+.year-icon {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    min-width: 30px;
+}
+
+.year-info h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: bold;
+}
+
+.year-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+.selected-year-display {
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: slideIn 0.5s ease;
+}
+
+.selected-year-icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.selected-year-text {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Scrollbar styling for dropdown */
+.year-dropdown-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.year-dropdown-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.year-dropdown-content::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+.year-dropdown-content::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Math Section */
+.math-game {
+    text-align: center;
+}
+
+.problem-display {
+    font-size: 3rem;
+    margin: 30px 0;
+    color: #4ecdc4;
+    font-weight: bold;
+}
+
+.problem-display span {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+/* Special styling for money problems */
+.problem-display .money-amount {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.answer-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.answer-btn {
+    background: linear-gradient(45deg, #a8e6cf, #88d8c0);
+    border: none;
+    padding: 20px 30px;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    min-width: 80px;
+}
+
+.answer-btn:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.answer-btn.correct {
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+}
+
+.answer-btn.incorrect {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+}
+
+/* Math Game Info and Controls */
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(45deg, #f0f8ff, #e6f3ff);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.timer-display, .progress-display, .score-display-math {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    font-weight: bold;
+    color: #4a4a4a;
+}
+
+.timer-display {
+    color: #ff6b6b;
+}
+
+.progress-display {
+    color: #4ecdc4;
+}
+
+.score-display-math {
+    color: #ffd93d;
+}
+
+.game-controls {
+    margin: 30px 0;
+}
+
+.game-results {
+    background: linear-gradient(45deg, #e8f5e8, #f0f8ff);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.game-results h3 {
+    color: #2d5a2d;
+    margin-bottom: 20px;
+}
+
+.results-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.results-summary p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: #4a4a4a;
+}
+
+.results-summary span {
+    font-weight: bold;
+    color: #4ecdc4;
+}
+
+/* Writing Section */
+.writing-activities {
+    text-align: center;
+}
+
+.writing-prompt {
+    background: linear-gradient(45deg, #e8f5e8, #f0f8ff);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.writing-prompt h3 {
+    color: #2d5a2d;
+    margin-bottom: 15px;
+}
+
+#story-prompt {
+    font-size: 1.2rem;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.writing-area {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.writing-area h3 {
+    color: #2d5a2d;
+    margin-bottom: 15px;
+}
+
+#story-text {
+    width: 100%;
+    min-height: 200px;
+    padding: 20px;
+    border: 3px solid #e0e0e0;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-family: 'Comic Neue', cursive;
+    resize: vertical;
+    outline: none;
+}
+
+#story-text:focus {
+    border-color: #4ecdc4;
+    box-shadow: 0 0 10px rgba(78, 205, 196, 0.3);
+}
+
+.writing-tools {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.word-practice {
+    background: linear-gradient(45deg, #fff3e0, #f3e5f5);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.word-practice h3 {
+    color: #e65100;
+    margin-bottom: 15px;
+}
+
+.word-display {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#practice-word {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #e65100;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Action Buttons */
+.action-btn {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    margin: 20px 10px;
+}
+
+.action-btn:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.go-back-btn {
+    background: linear-gradient(45deg, #6c757d, #495057);
+    color: white;
+    border: 2px solid #495057;
+}
+
+.go-back-btn:hover {
+    background: linear-gradient(45deg, #495057, #343a40);
+    border-color: #343a40;
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+    font-size: 1.1rem;
+}
+
+/* Settings Section Styles */
+.settings-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ChatGPT Integration Styles */
+.chatgpt-controls {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    color: white;
+}
+
+.chatgpt-header h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.api-key-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.api-key-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.api-key-input:focus {
+    outline: none;
+    background: white;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+}
+
+.chatgpt-status {
+    text-align: center;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.chatgpt-status.connected {
+    background: rgba(76, 175, 80, 0.8);
+    color: white;
+}
+
+.chatgpt-status.disconnected {
+    background: rgba(244, 67, 54, 0.8);
+    color: white;
+}
+
+.chatgpt-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.chatgpt-actions .action-btn {
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.chatgpt-actions .action-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.chatgpt-actions .action-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Enhanced ChatGPT Output Styles */
+.chatgpt-output {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border: 2px solid #667eea;
+    border-radius: 20px;
+    margin: 30px auto;
+    max-width: 800px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.output-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.output-header h4 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.close-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.output-content {
+    padding: 30px;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.ai-response {
+    color: #333;
+}
+
+.ai-response h1, .ai-response h2, .ai-response h3, .ai-response h4, .ai-response h5, .ai-response h6 {
+    color: #667eea;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.ai-response p {
+    margin-bottom: 15px;
+}
+
+.ai-response strong {
+    color: #764ba2;
+    font-weight: 600;
+}
+
+.ai-response ul, .ai-response ol {
+    margin: 15px 0;
+    padding-left: 25px;
+}
+
+.ai-response li {
+    margin-bottom: 8px;
+}
+
+/* Responsive Design for Score Display */
+@media (max-width: 768px) {
+    .score-display {
+        padding: 15px;
+        margin: 15px 0;
+    }
+    
+    .score-label {
+        font-size: 16px;
+    }
+    
+    .score-value {
+        font-size: 36px;
+    }
+    
+    .chatgpt-output {
+        margin: 20px 15px;
+        border-radius: 15px;
+    }
+    
+    .output-content {
+        padding: 20px;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .app-header h1 {
+        font-size: 2rem;
+    }
+    
+    .main-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-btn {
+        width: 200px;
+    }
+    
+    .content-area {
+        padding: 20px;
+    }
+    
+    /* Year dropdown mobile styles */
+    .year-dropdown-container {
+        max-width: 100%;
+        margin: 1rem 0;
+    }
+    
+    .year-dropdown-btn {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+    
+    .year-dropdown-content {
+        max-height: 300px;
+        left: 10px;
+        right: 10px;
+    }
+    
+    .year-option {
+        padding: 12px 15px;
+    }
+    
+    .year-info h4 {
+        font-size: 1rem;
+    }
+    
+    .year-info p {
+        font-size: 0.85rem;
+    }
+    
+    .problem-display {
+        font-size: 2rem;
+    }
+    
+    .answer-options {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .answer-btn {
+        width: 120px;
+    }
+    
+    .game-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .timer-display, .progress-display, .score-display-math {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .game-results {
+        padding: 20px;
+    }
+    
+    .results-summary {
+        padding: 15px;
+    }
+    
+    .results-summary p {
+        font-size: 1rem;
+    }
+}
+
+/* iPad and Tablet Specific Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .app-container {
+        max-width: 100%;
+        padding: 30px;
+    }
+    
+    .app-header h1 {
+        font-size: 3rem;
+    }
+    
+    .main-nav {
+        gap: 20px;
+    }
+    
+    .nav-btn {
+        padding: 18px 30px;
+        font-size: 1.2rem;
+        min-width: 180px;
+    }
+    
+    .content-area {
+        padding: 40px;
+    }
+    
+    .welcome-card {
+        padding: 60px;
+    }
+    
+    .welcome-card h2 {
+        font-size: 2.5rem;
+    }
+    
+    .welcome-card p {
+        font-size: 1.3rem;
+    }
+    
+    .learning-info h3 {
+        font-size: 1.8rem;
+    }
+    
+    .learning-info p {
+        font-size: 1.2rem;
+    }
+    
+    .year-dropdown-container {
+        max-width: 600px;
+    }
+    
+    .year-dropdown-btn {
+        padding: 20px 25px;
+        font-size: 1.3rem;
+    }
+    
+    .year-option {
+        padding: 20px 25px;
+    }
+    
+    .year-info h4 {
+        font-size: 1.3rem;
+    }
+    
+    .year-info p {
+        font-size: 1.1rem;
+    }
+    
+    .problem-display {
+        font-size: 3rem;
+    }
+    
+    .answer-btn {
+        padding: 20px 30px;
+        font-size: 1.3rem;
+        min-width: 150px;
+    }
+    
+    .writing-area textarea {
+        min-height: 300px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Larger touch targets for touch devices */
+    .nav-btn {
+        min-height: 60px;
+        min-width: 160px;
+    }
+    
+    .year-dropdown-btn {
+        min-height: 60px;
+    }
+    
+    .year-option {
+        min-height: 60px;
+    }
+    
+    .answer-btn {
+        min-height: 60px;
+        min-width: 140px;
+    }
+    
+    .action-btn {
+        min-height: 60px;
+        min-width: 120px;
+    }
+    
+    /* Better touch feedback */
+    .nav-btn:active,
+    .year-dropdown-btn:active,
+    .year-option:active,
+    .answer-btn:active,
+    .action-btn:active {
+        transform: scale(0.95);
+        transition: transform 0.1s ease;
+    }
+    
+    /* Disable hover effects on touch devices */
+    .nav-btn:hover,
+    .year-dropdown-btn:hover,
+    .year-option:hover,
+    .answer-btn:hover,
+    .action-btn:hover {
+        transform: none;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+}
+
+/* Landscape iPad Optimizations */
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: landscape) {
+    .app-header {
+        padding: 15px 30px;
+    }
+    
+    .app-header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 5px;
+    }
+    
+    .main-nav {
+        margin-bottom: 20px;
+    }
+    
+    .content-area {
+        padding: 30px;
+    }
+    
+    .welcome-card {
+        padding: 40px;
+    }
+}
+
+/* High DPI Display Support */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .app-header {
+        background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+        -webkit-background-size: cover;
+        background-size: cover;
+    }
+    
+    .nav-btn {
+        -webkit-background-size: cover;
+        background-size: cover;
+    }
+    
+    .year-dropdown-btn {
+        -webkit-background-size: cover;
+        background-size: cover;
+    }
+}

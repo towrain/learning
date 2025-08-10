@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#ffd93d">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="StudyPlan">
+    <meta name="description" content="Interactive study activities for Year 3-13 students">
+    
+    <title>Emma's Fun Learning World! 🌟</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="icons/icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="icons/icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-192x192.png">
+    
+    <!-- Splash Screen for iOS -->
+    <link rel="apple-touch-startup-image" href="icons/icon-512x512.png">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>🌟 Emma's Fun Learning World! 🌟</h1>
+            <div class="score-display">
+                <span>Stars: <span id="score">0</span> ⭐</span>
+            </div>
+        </header>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav">
+            <button class="nav-btn active" data-section="home">🏠 Home</button>
+            <button class="nav-btn" data-section="math">🔢 Math Fun</button>
+            <button class="nav-btn" data-section="writing">✍️ Writing Fun</button>
+            <button class="nav-btn" data-section="settings">⚙️ Settings</button>
+        </nav>
+
+        <!-- Content Sections -->
+        <main class="content-area">
+            <!-- Home Section -->
+            <section id="home" class="content-section active">
+                <div class="welcome-card">
+                    <h2>Welcome to Your Learning Adventure! 🎉</h2>
+                    <p>Choose a fun activity from the menu above!</p>
+                    <div class="learning-info">
+                        <h3>🎯 Perfect for Year 3 to Year 13 Students! 🎯</h3>
+                        <p>Our activities are designed to grow with you as you advance through your school years!</p>
+                        <div class="year-dropdown-container">
+                            <button class="year-dropdown-btn" id="yearDropdownBtn">
+                                <span>🎯 Select Your Year Level</span>
+                                <span class="dropdown-arrow">▼</span>
+                            </button>
+                            <div class="year-dropdown-content" id="yearDropdownContent">
+                                <div class="year-option" data-year="3">
+                                    <span class="year-icon">🌟</span>
+                                    <div class="year-info">
+                                        <h4>Year 3</h4>
+                                        <p>Fun math challenges and creative writing adventures</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="4">
+                                    <span class="year-icon">🌟</span>
+                                    <div class="year-info">
+                                        <h4>Year 4</h4>
+                                        <p>Advanced problem-solving and essay writing skills</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="5">
+                                    <span class="year-icon">🌟</span>
+                                    <div class="year-info">
+                                        <h4>Year 5</h4>
+                                        <p>Complex mathematical thinking and sophisticated writing</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="6">
+                                    <span class="year-icon">🌟</span>
+                                    <div class="year-info">
+                                        <h4>Year 6</h4>
+                                        <p>Fun math challenges and creative writing adventures</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="7">
+                                    <span class="year-icon">🚀</span>
+                                    <div class="year-info">
+                                        <h4>Year 7</h4>
+                                        <p>Advanced problem-solving and essay writing skills</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="8">
+                                    <span class="year-icon">🚀</span>
+                                    <div class="year-info">
+                                        <h4>Year 8</h4>
+                                        <p>Complex mathematical thinking and sophisticated writing</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="9">
+                                    <span class="year-icon">🚀</span>
+                                    <div class="year-info">
+                                        <h4>Year 9</h4>
+                                        <p>Fun math challenges and creative writing adventures</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="10">
+                                    <span class="year-icon">🚀</span>
+                                    <div class="year-info">
+                                        <h4>Year 10</h4>
+                                        <p>Advanced problem-solving and essay writing skills</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="11">
+                                    <span class="year-icon">🎓</span>
+                                    <div class="year-info">
+                                        <h4>Year 11</h4>
+                                        <p>Complex mathematical thinking and sophisticated writing</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="12">
+                                    <span class="year-icon">🎓</span>
+                                    <div class="year-info">
+                                        <h4>Year 12</h4>
+                                        <p>Fun math challenges and creative writing adventures</p>
+                                    </div>
+                                </div>
+                                <div class="year-option" data-year="13">
+                                    <span class="year-icon">🎓</span>
+                                    <div class="year-info">
+                                        <h4>Year 13</h4>
+                                        <p>Advanced problem-solving and essay writing skills</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="selected-year-display" id="selectedYearDisplay" style="display: none;">
+                                <span class="selected-year-icon">🎯</span>
+                                <span class="selected-year-text">Year level selected!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fun-characters">
+                        <div class="character">🐱</div>
+                        <div class="character">🐶</div>
+                        <div class="character">🦄</div>
+                        <div class="character">🐸</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Math Section -->
+            <section id="math" class="content-section">
+                <h2>🔢 Math Fun Time! 🔢</h2>
+                <div class="math-game">
+                    <div class="game-info">
+                        <div class="timer-display">
+                            <span>⏰ Time: <span id="timer">30:00</span></span>
+                        </div>
+                        <div class="progress-display">
+                            <span>📊 Question: <span id="current-question">1</span> of 100</span>
+                        </div>
+                        <div class="score-display-math">
+                            <span>⭐ Score: <span id="math-score">0</span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="problem-display">
+                        <span id="num1">5</span>
+                        <span id="operator">+</span>
+                        <span id="num2">3</span>
+                        <span>=</span>
+                        <span id="question-mark">?</span>
+                    </div>
+                    
+                    <div class="answer-options">
+                        <button class="answer-btn" data-answer="7">7</button>
+                        <button class="answer-btn" data-answer="8">8</button>
+                        <button class="answer-btn" data-answer="9">9</button>
+                    </div>
+                    
+                    <div class="game-controls">
+                        <button id="start-game" class="action-btn">🚀 Start Math Challenge!</button>
+                        <button id="new-problem" class="action-btn" style="display: none;">Next Problem! ➡️</button>
+                        <button id="go-back-math" class="action-btn go-back-btn">⬅️ Go Back</button>
+                    </div>
+                    
+                    <div class="game-results" style="display: none;">
+                        <h3>🎉 Math Challenge Complete! 🎉</h3>
+                        <div class="results-summary">
+                            <p>Final Score: <span id="final-score">0</span> ⭐</p>
+                            <p>Questions Answered: <span id="questions-answered">0</span>/100</p>
+                            <p>Time Taken: <span id="time-taken">0:00</span></p>
+                            <p>Accuracy: <span id="accuracy">0</span>%</p>
+                        </div>
+                        <button id="play-again" class="action-btn">🔄 Play Again!</button>
+                        <button id="go-back-results" class="action-btn go-back-btn">⬅️ Go Back</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Writing Section -->
+            <section id="writing" class="content-section">
+                <h2>✍️ Writing Fun! ✍️</h2>
+                <div class="writing-activities">
+                    <div class="writing-prompt">
+                        <h3>📝 Story Starter</h3>
+                        <p id="story-prompt">Once upon a time, there was a magical cat who could fly...</p>
+                        <button id="new-prompt" class="action-btn">New Story Idea! ✨</button>
+                    </div>
+                    <div class="writing-area">
+                        <h3>✍️ Your Story</h3>
+                        <textarea id="story-text" placeholder="Write your amazing story here! 🚀"></textarea>
+                        <div class="writing-tools">
+                            <button id="save-story" class="action-btn">Save Story! 💾</button>
+                            <button id="clear-story" class="action-btn">Clear Story! 🗑️</button>
+                            <button id="get-writing-feedback" class="action-btn">Get Feedback! 🤖</button>
+                        </div>
+                    </div>
+                    <div class="word-practice">
+                        <div class="word-display">
+                            <span id="practice-word">Happy</span>
+                        </div>
+                        <button id="new-word" class="action-btn">Generate New Words! 📚</button>
+                        <div class="word-info">
+                            <div id="all-words-display" style="display: none; margin-top: 10px; padding: 10px; background: #f0f8ff; border-radius: 8px; border: 1px solid #ddd;">
+                                <p style="margin: 0 0 8px 0; font-weight: bold; color: #333;">📚 All Generated Words:</p>
+                                <div id="words-list" style="font-size: 1.1rem; color: #666;"></div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings Section -->
+            <section id="settings" class="content-section">
+                <h2>⚙️ Settings & AI Assistant ⚙️</h2>
+                <div class="settings-container">
+                    <div class="chatgpt-controls">
+                        <div class="chatgpt-header">
+                            <h3>🤖 AI Math & Writing Assistant</h3>
+                        </div>
+                        
+                        <div class="api-key-section">
+                            <input type="password" id="api-key-input" class="api-key-input" placeholder="Enter your OpenAI API key">
+                            <button id="save-api-key" class="action-btn">💾 Save API Key</button>
+                            <button id="clear-api-key" class="action-btn">🗑️ Clear API Key</button>
+                        </div>
+                        
+                        <div class="chatgpt-status" id="chatgpt-status">
+                            <span>🔴 ChatGPT Disconnected</span>
+                        </div>
+                        
+                        <div class="chatgpt-actions">
+                            <button id="generate-ai-math" class="action-btn" disabled>🧮 Generate AI Math Question</button>
+                            <button id="get-math-help" class="action-btn" disabled>💡 Get Math Help</button>
+                            <button id="review-answer" class="action-btn" disabled>✅ Review Answer</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Global ChatGPT Output Display -->
+        <div class="chatgpt-output" id="chatgpt-output" style="display: none;">
+            <div class="output-header">
+                <h4 id="ai-response-title">🤖 AI Response</h4>
+                <button class="close-btn" onclick="closeChatGPTOutput()">×</button>
+            </div>
+            <div class="output-content">
+                <div class="ai-response" id="ai-response"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>Made with ❤️ for Emma! Have fun learning!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
